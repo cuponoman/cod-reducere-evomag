@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Cuvinte cheie: [cupon Evomag](https://cuponoman.ro/magazin/evomag), [cod promotional Evomag](https://cuponoman.ro/magazin/evomag), [cod reducere Evomag](https://cuponoman.ro/magazin/evomag), [voucher Evomag](https://cuponoman.ro/magazin/evomag) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/evomag](https://cuponoman.ro/magazin/evomag)...
