@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-evomag",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere evoMAG",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "evomag",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-evomag.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/evomag"
+}
